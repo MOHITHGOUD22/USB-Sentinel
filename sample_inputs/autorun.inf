@@ -1,0 +1,4 @@
+[autorun]
+open=payload.exe
+action=Open folder to view files
+icon=payload.exe

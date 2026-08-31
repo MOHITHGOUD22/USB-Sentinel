@@ -1,0 +1,1 @@
+cmd.exe /c start /b powershell.exe -w hidden -enc SGVsbG8gV29ybGQ=
